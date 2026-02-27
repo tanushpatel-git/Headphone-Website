@@ -105,6 +105,7 @@ const ScrollAnimation = () => {
 
   return (
     <div ref={containerRef} className="relative w-full h-screen bg-black">
+      <h1 className="relative z-50 left-[300px] top-[300px] text-white text-9xl opacity-45">Head Phone Era</h1>
       <canvas
         ref={canvasRef}
         className="fixed inset-0 w-full h-screen"
